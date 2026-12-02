@@ -30,7 +30,7 @@ The dashboard provides insights into employee attrition patterns across differen
 
 ### 1. HR Overview
 
-![HR Overview](Screenshots/HR-Overview.png)
+![HR Overview](HR-Overview.png)
 
 ### 2. Employee Attrition Analysis
 
