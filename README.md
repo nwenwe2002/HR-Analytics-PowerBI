@@ -34,15 +34,15 @@ The dashboard provides insights into employee attrition patterns across differen
 
 ### 2. Employee Attrition Analysis
 
-![Employee Attrition Analysis](Screenshots/Employee-Attrition-Analysis.png)
+![Employee Attrition Analysis](Employee-Attrition-Analysis.png)
 
 ### 3. Employee Experience & Retention
 
-![Employee Experience & Retention](Screenshots/Employee-Experience-Retention.png)
+![Employee Experience & Retention](Employee-Experience-Retention.png)
 
 ### 4. Key Insights & Recommendations
 
-![Key Insights & Recommendations](Screenshots/Key-Insights-Recommendations.png)
+![Key Insights & Recommendations](Key-Insights-Recommendations.png)
 
 ## Key Insights
 
